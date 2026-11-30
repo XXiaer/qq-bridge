@@ -1,0 +1,91 @@
+{
+  "app": {
+    "singletonPort": 0
+  },
+  "napcat": {
+    "dir": "D:/edgeload/NapCat.Shell",
+    "launcher": "launcher-win10.bat",
+    "quickLoginQQ": "2028243458"
+  },
+  "onebot": {
+    "mode": "forward",
+    "wsUrl": "ws://127.0.0.1:13947",
+    "httpUrl": "http://127.0.0.1:13946",
+    "reversePort": 13947,
+    "accessToken": ""
+  },
+  "trigger": {
+    "groupRequireAt": true,
+    "groupAlwaysReply": false,
+    "prefixes": [
+      "/ask",
+      "/ai"
+    ],
+    "privateAlwaysOn": true
+  },
+  "access": {
+    "requireWhitelist": true,
+    "allowUsers": [
+      "200001"
+    ],
+    "allowGroups": [
+      "900001"
+    ],
+    "allowPrivate": true,
+    "logBlocked": true
+  },
+  "session": {
+    "scope": "user"
+  },
+  "ai": {
+    "backend": "mock",
+    "timeoutMs": 180000,
+    "appapi": {
+      "baseUrl": "auto",
+      "path": "/api/v1/llm/completions",
+      "accessToken": "iOZEsIqgU2ZRiDv3fwqZj9BTaHKOvNp1caTSl6lAQHA",
+      "maxTurns": 8,
+      "model": "",
+      "historyTurns": 6,
+      "systemPromptFile": "persona.md",
+      "systemPromptSuffixFile": "persona-机制.md",
+      "systemPrompt": "",
+      "personaName": "小鲸鱼"
+    },
+    "cli": {
+      "cliPath": "F:/ai-projects/WorkBuddy/resources/app.asar.unpacked/cli/bin/codebuddy",
+      "nodePath": "",
+      "workspace": "workspace",
+      "permissionMode": "dontAsk",
+      "model": "",
+      "addDirs": [],
+      "extraArgs": [],
+      "env": {}
+    },
+    "http": {
+      "url": "",
+      "timeoutMs": 180000,
+      "headers": {}
+    },
+    "mock": {
+      "delayMs": 20
+    }
+  },
+  "reply": {
+    "maxChars": 1500,
+    "chunkDelayMs": 600,
+    "splitToken": "---MSG---",
+    "splitDelayMs": 2500,
+    "maxSegments": 4,
+    "skipToken": "---SKIP---"
+  },
+  "queue": {
+    "maxConcurrent": 2,
+    "maxPerSession": 5
+  },
+  "log": {
+    "file": "logs/e2e.log",
+    "level": "debug",
+    "pidFile": "logs/e2e.pid"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "qq-bridge",
+  "version": "0.1.0",
+  "private": true,
+  "description": "把 WorkBuddy 接到 QQ：OneBot 11 协议端 -> 桥接脚本 -> WorkBuddy AI 后端",
+  "main": "src/bridge.js",
+  "scripts": {
+    "start": "node src/bridge.js",
+    "mock": "node test/mock-onebot.js",
+    "e2e": "node test/e2e.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}

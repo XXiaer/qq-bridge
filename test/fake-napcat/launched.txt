@@ -1,0 +1,3 @@
+launched-ok 
+cwd=F:\ai-projects\qq-bridge\test\fake-napcat 
+arg1=-q 

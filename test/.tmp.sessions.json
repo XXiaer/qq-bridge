@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "savedAt": 1791891665051,
+  "sessions": {
+    "user:999001": {
+      "sessionId": "5eb4389f-e36a-47be-afc7-2f4ff6b5d332",
+      "createdAt": 1791891660458,
+      "turns": 2,
+      "history": [
+        {
+          "role": "user",
+          "text": "记住一个词：青椒炒蛋。只回「记住了」三个字。",
+          "at": 1791891662792
+        },
+        {
+          "role": "assistant",
+          "text": "记住了",
+          "at": 1791891662796
+        },
+        {
+          "role": "user",
+          "text": "我上一句让你记的词是什么？只回那个词。",
+          "at": 1791891665048
+        },
+        {
+          "role": "assistant",
+          "text": "青椒炒蛋",
+          "at": 1791891665051
+        }
+      ],
+      "lastUsed": 1791891663107,
+      "nickname": "记忆测试"
+    }
+  }
+}

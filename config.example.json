@@ -1,0 +1,86 @@
+{
+  "app": {
+    "singletonPort": 3010
+  },
+  "napcat": {
+    "dir": "D:/path/to/NapCat.Shell",
+    "launcher": "launcher-win10.bat",
+    "quickLoginQQ": "100000000"
+  },
+  "onebot": {
+    "mode": "forward",
+    "wsUrl": "ws://127.0.0.1:3001",
+    "httpUrl": "http://127.0.0.1:3000",
+    "reversePort": 3001,
+    "accessToken": "",
+    "watchdog": true,
+    "staleTimeoutMs": 75000,
+    "keepalive": true,
+    "pingIntervalMs": 20000
+  },
+  "trigger": {
+    "groupRequireAt": true,
+    "groupAlwaysReply": false,
+    "prefixes": ["/ask", "/ai"],
+    "privateAlwaysOn": true
+  },
+  "access": {
+    "requireWhitelist": true,
+    "allowUsers": ["100000001"],
+    "allowGroups": [],
+    "allowPrivate": true,
+    "enableGroups": false,
+    "logBlocked": true,
+    "owners": ["100000001"]
+  },
+  "session": {
+    "scope": "user"
+  },
+  "ai": {
+    "backend": "appapi",
+    "timeoutMs": 180000,
+    "appapi": {
+      "baseUrl": "auto",
+      "path": "/api/v1/llm/completions",
+      "accessToken": "",
+      "maxTurns": 8,
+      "model": "",
+      "historyTurns": 6,
+      "systemPromptFile": "persona.md",
+      "systemPromptSuffixFile": "persona-机制.md",
+      "systemPrompt": "",
+      "personaName": "小鲸鱼"
+    },
+    "cli": {
+      "cliPath": "",
+      "nodePath": "",
+      "workspace": "workspace",
+      "permissionMode": "dontAsk",
+      "model": "",
+      "addDirs": [],
+      "extraArgs": [],
+      "env": {}
+    },
+    "http": {
+      "url": "",
+      "timeoutMs": 180000,
+      "headers": {}
+    }
+  },
+  "reply": {
+    "maxChars": 1500,
+    "chunkDelayMs": 600,
+    "splitToken": "---MSG---",
+    "splitDelayMs": 2500,
+    "maxSegments": 4,
+    "skipToken": "---SKIP---"
+  },
+  "queue": {
+    "maxConcurrent": 2,
+    "maxPerSession": 5
+  },
+  "log": {
+    "file": "logs/bridge.log",
+    "level": "debug"
+  }
+}

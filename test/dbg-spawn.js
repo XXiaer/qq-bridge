@@ -1,0 +1,11 @@
+'use strict';
+const path = require('path');
+const { spawnSync } = require('child_process');
+const ROOT = path.resolve(__dirname, '..');
+const NODE = process.execPath;
+console.log('NODE =', NODE);
+const r = spawnSync(NODE, [path.join(ROOT, 'scripts', 'napcat.js'), 'probe'], { encoding: 'utf8' });
+console.log('status =', r.status);
+console.log('error  =', r.error ? r.error.message : '(无)');
+console.log('stdout =', JSON.stringify(r.stdout));
+console.log('stderr =', JSON.stringify(r.stderr));
